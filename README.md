@@ -37,6 +37,7 @@ Here are some ideas to get you started:
 ## 🌸 about me
 
 - 💻 cs + math @ purdue
+- 🧾 incoming swe intern @ stripe (winter 2027)
 - 💼 returning sde intern @ aws (summer 2026) - worked on search indexing optimization for a globally replicated document database
 - 🎟️ sde intern @ aws (summer 2025) - pushed new features to prod for amazon's internal ticketing and issue management api
 - 💡 interested in backend infra, ml & agents, & robotics
